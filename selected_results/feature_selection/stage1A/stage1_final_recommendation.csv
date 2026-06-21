@@ -1,0 +1,2 @@
+Recommended_Selector,Recommended_TopN,Why_Selected,Overall_Mean_Macro_Recall,Overall_Mean_Macro_F1,Overall_Mean_MCC,Overall_Mean_Accuracy,Overall_Avg_Std_Macro_Recall,Avg_Jaccard_Overlap,Overall_Mean_Selected_Feature_Count
+Boruta,AllRelevant,"Chosen by priority rule: highest overall mean Macro Recall first, then Macro F1, MCC, lower average fold std, higher Jaccard stability, and simpler feature count when close.",0.775,0.7688242313242313,0.6824084776811461,0.775,0.13184180526745842,0.42740935325663065,27.0

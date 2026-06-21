@@ -1,0 +1,27 @@
+STAGE 1 FEATURE-SELECTION BENCHMARK REPORT
+============================================================
+Input file: /home/hpc/dsnf/dsnf110h/Original_Data/Final_Omics_Ready_for_GAN.csv
+Samples: 60
+Candidate numeric features: 1774
+Class counts:
+Condition
+K       20
+UDK     20
+NEKT    20
+
+FINAL RECOMMENDATION
+Recommended_Selector Recommended_TopN                                                                                                                                                                  Why_Selected  Overall_Mean_Macro_Recall  Overall_Mean_Macro_F1  Overall_Mean_MCC  Overall_Mean_Accuracy  Overall_Avg_Std_Macro_Recall  Avg_Jaccard_Overlap  Overall_Mean_Selected_Feature_Count
+              Boruta      AllRelevant Chosen by priority rule: highest overall mean Macro Recall first, then Macro F1, MCC, lower average fold std, higher Jaccard stability, and simpler feature count when close.                      0.775               0.768824          0.682408                  0.775                      0.131842             0.427409                                 27.0
+
+TOP 10 FINAL RANKING
+ Final_Rank      Selector        TopN  Overall_Mean_Macro_Recall  Overall_Mean_Macro_F1  Overall_Mean_MCC  Overall_Mean_Accuracy  Overall_Avg_Std_Macro_Recall  Overall_Avg_Std_Macro_F1  Overall_Avg_Std_MCC  Overall_Avg_Std_Accuracy  Overall_Mean_Selected_Feature_Count  Avg_Jaccard_Overlap  Mean_Selected_Feature_Count  Std_Selected_Feature_Count
+          1        Boruta AllRelevant                   0.775000               0.768824          0.682408               0.775000                      0.131842                  0.137465             0.188026                  0.131842                                 27.0             0.427409                         27.0                    6.204837
+          2         ANOVA          50                   0.766667               0.757804          0.664369               0.766667                      0.133227                  0.143261             0.195953                  0.133227                                 50.0             0.444804                         50.0                    0.000000
+          3         ANOVA         100                   0.758333               0.748078          0.652758               0.758333                      0.112581                  0.123563             0.168776                  0.112581                                100.0             0.476178                        100.0                    0.000000
+          4 RF_Importance          50                   0.729167               0.716031          0.618182               0.729167                      0.097253                  0.100235             0.141934                  0.097253                                 50.0             0.366065                         50.0                    0.000000
+          5         ANOVA         200                   0.712500               0.708722          0.580023               0.712500                      0.093863                  0.094336             0.144387                  0.093863                                200.0             0.482471                        200.0                    0.000000
+          6 RF_Importance         800                   0.712500               0.705899          0.583564               0.712500                      0.116685                  0.118684             0.171529                  0.116685                                800.0             0.389772                        800.0                    0.000000
+          7 RF_Importance         100                   0.700000               0.691282          0.568095               0.700000                      0.104646                  0.111004             0.159418                  0.104646                                100.0             0.329679                        100.0                    0.000000
+          8         ANOVA         300                   0.695833               0.691164          0.553542               0.695833                      0.132033                  0.135294             0.198334                  0.132033                                300.0             0.490175                        300.0                    0.000000
+          9         ANOVA         800                   0.695833               0.690754          0.552733               0.695833                      0.112714                  0.117333             0.170394                  0.112714                                800.0             0.598016                        800.0                    0.000000
+         10 RF_Importance         200                   0.695833               0.690046          0.558914               0.695833                      0.112958                  0.114549             0.172551                  0.112958                                200.0             0.307015                        200.0                    0.000000

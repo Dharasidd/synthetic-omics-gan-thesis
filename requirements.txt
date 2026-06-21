@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+jupyter
+notebook
+ipykernel
+openpyxl
+torch
+sdv
+boruta
+tqdm

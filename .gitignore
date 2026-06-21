@@ -1,0 +1,63 @@
+
+# Fold-level real data and fold identifiers
+*train_scaled_real.csv
+*test_scaled_real.csv
+*train_scaled_for_*.csv
+*train_indices.csv
+*test_indices.csv
+
+# Row-level synthetic generated data
+*synthetic_balanced*.csv
+
+# Row-level memorization outputs
+*memorization_exact_match_flags.csv
+*memorization_nearest_neighbor.csv
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environments
+venv/
+.venv/
+env/
+
+# Raw/private/patient-level data
+Final_Omics_Ready_for_GAN.csv
+data/raw/
+data/private/
+*.xlsx
+
+# Large model/checkpoint files
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pkl
+*.joblib
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Logs and cache
+*.log
+cache/
+tmp/
+temp/
+
+*features.csv
+# Public repo cleanup: exclude fold-level plots and feature lists
+selected_results/**/plots/heatmaps/
+selected_results/**/plots/pca/
+selected_results/**/plots/fold*_ANOVA_*_pca.png
+selected_results/**/selected_features/
+*selected_features_by_fold*
+*feature_frequency_table*

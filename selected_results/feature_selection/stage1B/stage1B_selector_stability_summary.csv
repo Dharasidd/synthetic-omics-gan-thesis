@@ -1,0 +1,5 @@
+Selector,Mean_Selected_Feature_Count,Std_Selected_Feature_Count,Average_Jaccard_Overlap
+Boruta,27.0,5.549774770204643,0.42740935325663065
+ANOVA_50,50.0,0.0,0.4448042075859385
+ANOVA_100,100.0,0.0,0.4761782577134165
+FullReference,1774.0,0.0,1.0
